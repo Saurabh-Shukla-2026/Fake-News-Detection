@@ -1,0 +1,6 @@
+{
+  "name": "Fake News Detector",
+  "description": "An elegant and easy-to-use tool to verify news headlines, cross-referencing real-time sources with Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
